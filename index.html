@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Job Fit Analyzer</title>
+  </head>
+  <body>
+    <div class="cards-holder">
+      <div class="job card">
+        <h2 class="title">Job Description</h2>
+        <p class="description">
+          Upload your job description here for analyzing
+        </p>
+        <button class="upload-button">Upload</button>
+      </div>
+      <div class="resume card">
+        <h2 class="title">Resume</h2>
+        <p class="description">Upload your Resume here for analyzing</p>
+        <button class="upload-button">Upload</button>
+      </div>
+    </div>
+    <div class="upload-box">
+      <input type="file" id="job-description" hidden />
+      <label for="job-description" class="upload-button">Choose File</label>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
