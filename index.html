@@ -16,21 +16,88 @@
   <body>
     <div class="cards-holder">
       <div class="job card">
-        <h2 class="title">Job Description</h2>
+        <h2 class="title">
+          <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+              <path
+                d="M128.1 64C92.8 64 64.1 92.7 64.1 128L64.1 512C64.1 547.3 92.8 576 128.1 576L274.3 576L285.2 521.5C289.5 499.8 300.2 479.9 315.8 464.3L448 332.1L448 234.6C448 217.6 441.3 201.3 429.3 189.3L322.8 82.7C310.8 70.7 294.5 64 277.6 64L128.1 64zM389.6 240L296.1 240C282.8 240 272.1 229.3 272.1 216L272.1 122.5L389.6 240zM332.3 530.9L320.4 590.5C320.2 591.4 320.1 592.4 320.1 593.4C320.1 601.4 326.6 608 334.7 608C335.7 608 336.6 607.9 337.6 607.7L397.2 595.8C409.6 593.3 421 587.2 429.9 578.3L548.8 459.4L468.8 379.4L349.9 498.3C341 507.2 334.9 518.6 332.4 531zM600.1 407.9C622.2 385.8 622.2 350 600.1 327.9C578 305.8 542.2 305.8 520.1 327.9L491.3 356.7L571.3 436.7L600.1 407.9z"
+              />
+            </svg>
+          </div>
+          Job Description
+        </h2>
         <p class="description">
-          Upload your job description here for analyzing
+          Paste or upload the job description you want to analyze. This helps
+          the system understand what
+          <span class="highlight">skills, qualifications, and keywords</span>
+          employers are looking for.
         </p>
-        <button class="upload-button">Upload</button>
+        <button class="add-btn primary-button">Add</button>
       </div>
       <div class="resume card">
-        <h2 class="title">Resume</h2>
-        <p class="description">Upload your Resume here for analyzing</p>
-        <button class="upload-button">Upload</button>
+        <h2 class="title">
+          <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+              <path
+                d="M304 112L192 112C183.2 112 176 119.2 176 128L176 512C176 520.8 183.2 528 192 528L448 528C456.8 528 464 520.8 464 512L464 272L376 272C336.2 272 304 239.8 304 200L304 112zM444.1 224L352 131.9L352 200C352 213.3 362.7 224 376 224L444.1 224zM128 128C128 92.7 156.7 64 192 64L325.5 64C342.5 64 358.8 70.7 370.8 82.7L493.3 205.3C505.3 217.3 512 233.6 512 250.6L512 512C512 547.3 483.3 576 448 576L192 576C156.7 576 128 547.3 128 512L128 128z"
+              />
+            </svg>
+          </div>
+          Resume
+        </h2>
+        <p class="description">
+          Upload your resume to <span class="highlight">evaluate</span> how well
+          it matches the job description. The system will analyze your skills,
+          experience, and keywords.
+        </p>
+        <button class="add-btn primary-button">Add</button>
       </div>
     </div>
-    <div class="upload-box">
-      <input type="file" id="job-description" hidden />
-      <label for="job-description" class="upload-button">Choose File</label>
+    <div class="modal">
+      <div class="modal-content">
+        <h2 class="modal-title">Upload File</h2>
+        <div class="upload-area">
+          <input type="file" id="file-input" hidden />
+          <label for="file-input" class="upload-box">
+            <div class="upload-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                  d="M342.6 73.4C330.1 60.9 309.8 60.9 297.3 73.4L169.3 201.4C156.8 213.9 156.8 234.2 169.3 246.7C181.8 259.2 202.1 259.2 214.6 246.7L288 173.3L288 384C288 401.7 302.3 416 320 416C337.7 416 352 401.7 352 384L352 173.3L425.4 246.7C437.9 259.2 458.2 259.2 470.7 246.7C483.2 234.2 483.2 213.9 470.7 201.4L342.7 73.4zM160 416C160 398.3 145.7 384 128 384C110.3 384 96 398.3 96 416L96 480C96 533 139 576 192 576L448 576C501 576 544 533 544 480L544 416C544 398.3 529.7 384 512 384C494.3 384 480 398.3 480 416L480 480C480 497.7 465.7 512 448 512L192 512C174.3 512 160 497.7 160 480L160 416z"
+                />
+              </svg>
+            </div>
+            <p>Drag and Drop or <span>choose file</span></p>
+            <p class="info">PDF, DOCX | Max Size: 25MB</p>
+          </label>
+        </div>
+        <div class="file">
+          <div class="info">
+            <div class="icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                  d="M128 64C92.7 64 64 92.7 64 128L64 512C64 547.3 92.7 576 128 576L308 576C285.3 544.5 272 505.8 272 464C272 363.4 349.4 280.8 448 272.7L448 234.6C448 217.6 441.3 201.3 429.3 189.3L322.7 82.7C310.7 70.7 294.5 64 277.5 64L128 64zM389.5 240L296 240C282.7 240 272 229.3 272 216L272 122.5L389.5 240zM608 464C608 384.5 543.5 320 464 320C384.5 320 320 384.5 320 464C320 543.5 384.5 608 464 608C543.5 608 608 543.5 608 464zM521.4 403.1C528.5 408.3 530.1 418.3 524.9 425.4L460.9 513.4C458.1 517.2 453.9 519.6 449.2 519.9C444.5 520.2 439.9 518.6 436.6 515.3L396.6 475.3C390.4 469.1 390.4 458.9 396.6 452.7C402.8 446.5 413 446.5 419.2 452.7L446 479.5L499 406.6C504.2 399.5 514.2 397.9 521.4 403.1z"
+                />
+              </svg>
+            </div>
+            <div class="text">
+              <h3 class="file-name"></h3>
+              <span class="type"></span>
+              <span class="size"></span>
+            </div>
+          </div>
+          <div class="progress" data-progress="0%">
+            <span class="progress-bar" data-max="25"></span>
+          </div>
+        </div>
+        <div class="modal-buttons">
+          <button class="cancel-btn">Cancel</button>
+          <button class="confirm-btn primary-button">Confirm</button>
+        </div>
+      </div>
     </div>
     <script src="js/main.js"></script>
   </body>
